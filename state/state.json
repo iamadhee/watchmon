@@ -2,12 +2,12 @@
   "alerted": {
     "under_threshold:itmff8a8qze6hgj9": 7695
   },
-  "last_attempt_ts": 1795986244.5489466,
-  "updated": "2026-11-29T21:10:58+00:00",
+  "last_attempt_ts": 1796006972.4200664,
+  "updated": "2026-11-30T02:57:20+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1795986244.5489466,
-  "last_history_ts": 1795986244.5489466,
-  "history_offset": 70
+  "last_success_ts": 1796006972.4200664,
+  "last_history_ts": 1796006972.4200664,
+  "history_offset": 0
 }
