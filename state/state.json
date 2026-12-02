@@ -1,11 +1,13 @@
 {
-  "alerted": {},
-  "last_attempt_ts": 1796161673.7215052,
-  "updated": "2026-12-01T21:54:18+00:00",
+  "alerted": {
+    "under_threshold:itmff8a8qze6hgj9": 7695
+  },
+  "last_attempt_ts": 1796231427.915978,
+  "updated": "2026-12-02T17:17:44+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1796161673.7215052,
-  "last_history_ts": 1796161673.7215052,
-  "history_offset": 42
+  "last_success_ts": 1796231427.915978,
+  "last_history_ts": 1796231427.915978,
+  "history_offset": 56
 }
