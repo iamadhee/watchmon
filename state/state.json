@@ -1,11 +1,14 @@
 {
-  "alerted": {},
-  "last_attempt_ts": 1796434172.3868878,
-  "updated": "2026-12-05T01:36:25+00:00",
+  "alerted": {
+    "steal:itmabde778733048": 4725,
+    "steal:itm040fd871e0089": 4725
+  },
+  "last_attempt_ts": 1796463437.7741094,
+  "updated": "2026-12-05T09:45:06+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1796434172.3868878,
-  "last_history_ts": 1796434172.3868878,
-  "history_offset": 28
+  "last_success_ts": 1796463437.7741094,
+  "last_history_ts": 1796463437.7741094,
+  "history_offset": 42
 }
