@@ -1,11 +1,11 @@
 {
   "alerted": {},
-  "last_attempt_ts": 1796409343.9460075,
-  "updated": "2026-12-04T18:42:51+00:00",
+  "last_attempt_ts": 1796434172.3868878,
+  "updated": "2026-12-05T01:36:25+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1796409343.9460075,
-  "last_history_ts": 1796409343.9460075,
-  "history_offset": 14
+  "last_success_ts": 1796434172.3868878,
+  "last_history_ts": 1796434172.3868878,
+  "history_offset": 28
 }
