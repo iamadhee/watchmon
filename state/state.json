@@ -1,15 +1,15 @@
 {
   "alerted": {
-    "steal:itmabde778733048": 4725,
     "steal:itm1451f87fd76e6": 4950,
-    "steal:itmc2e8f4ccb0377": 5400
+    "steal:itmc2e8f4ccb0377": 5400,
+    "steal:itm5e970c0fbf6e4": 4950
   },
-  "last_attempt_ts": 1796659161.0007746,
-  "updated": "2026-12-07T16:07:22+00:00",
+  "last_attempt_ts": 1796705514.3102856,
+  "updated": "2026-12-08T04:59:41+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1796659161.0007746,
-  "last_history_ts": 1796659161.0007746,
-  "history_offset": 56
+  "last_success_ts": 1796705514.3102856,
+  "last_history_ts": 1796705514.3102856,
+  "history_offset": 70
 }
