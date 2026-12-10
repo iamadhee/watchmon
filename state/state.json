@@ -4,12 +4,12 @@
     "steal:itm1451f87fd76e6": 4950,
     "steal:itmc2e8f4ccb0377": 5400
   },
-  "last_attempt_ts": 1796879372.368698,
-  "updated": "2026-12-10T05:17:17+00:00",
+  "last_attempt_ts": 1796936918.2962105,
+  "updated": "2026-12-10T21:15:50+00:00",
   "failures": 0,
   "last_failure": null,
   "backoff_until_ts": 0,
-  "last_success_ts": 1796879372.368698,
-  "last_history_ts": 1796879372.368698,
-  "history_offset": 42
+  "last_success_ts": 1796936918.2962105,
+  "last_history_ts": 1796936918.2962105,
+  "history_offset": 56
 }
